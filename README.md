@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👨‍💻 Rodrigo | Back-End Developer (Python)
 
-<!--
-**DigoviskY/DigoviskY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo ao meu portfólio!  
+Sou um desenvolvedor Back-End focado em **Python**, apaixonado por construir APIs robustas, escaláveis e seguras.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+- 🎯 Objetivo: Ingressar como **Desenvolvedor Back-End Python Júnior**
+- 📚 Experiência: Em formação, com foco em fundamentos sólidos e prática aplicada
+- 💻 Preferência: **Código** e resolução de problemas
+- 🔧 Interesses: Python, JavaScript, APIs REST, Bancos SQL/NoSQL
+
+---
+
+## 🧩 Habilidades
+
+**Core Skills**
+- Python (Flask / FastAPI)
+- Desenvolvimento de APIs REST
+- Bancos de dados SQL (PostgreSQL, MySQL)
+- Versionamento com Git/GitHub
+- Testes de API (Postman/Insomnia)
+
+**Complementares**
+- NoSQL (MongoDB)
+- JavaScript básico para integração
+- Docker e deploy de aplicações
+
+
+---
+
+## 💬 Contato
+  
+- 💼 LinkedIn: https://www.linkedin.com/in/rodrigo-freire-ba6377202/
+
+---
